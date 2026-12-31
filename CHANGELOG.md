@@ -17,6 +17,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 - `golang.org/x/net` is v0.64.0, which fixes GO-2026-7051 (excessive CPU use while
   processing internationalized host names). `govulncheck` reports the call as
   reachable from this tool.
+- Built with Go 1.27.5, which `go.mod` now requires. The published binaries
+  were built with Go 1.27.4, whose standard library has GO-2026-7037,
+  GO-2026-7038, GO-2026-7039, GO-2026-7049, GO-2026-7051 and GO-2026-7052.
 
 ## [0.8.2] - 2026-11-24
 
